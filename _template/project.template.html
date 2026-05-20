@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{NAME}} · egor bogautdinov</title>
+<link rel="icon" href="data:,">
+<link href="https://cdn.jsdelivr.net/npm/maplibre-gl@5.6.0/dist/maplibre-gl.css" rel="stylesheet">
+<link rel="stylesheet" href="../shared.css">
+</head>
+<body>
+{{HEADER}}
+{{DRAWER}}
+
+<div class="page">
+  <section class="view" id="view-project">
+    <div class="project-layout">
+      <div class="project-left">
+        <a href="../">back</a>
+        <div class="project-name">{{NAME}}</div>
+        <div class="project-tags">{{TAGS_HTML}}</div>
+        <div class="project-copy">{{SUMMARY_HTML}}</div>
+        {{EXTERNAL_HTML}}
+        <div class="project-globe-wrap" style="margin-top:18px;">
+          <div id="project-globe-map" class="project-globe"></div>
+        </div>
+      </div>
+      <div class="project-middle">
+        <div class="project-gallery">{{GALLERY_HTML}}</div>
+        <div class="project-text-section">
+          <div class="section-rule">{{ANNOTATION}}</div>
+        </div>
+      </div>
+      <div class="project-empty"></div>
+    </div>
+  </section>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/maplibre-gl@5.6.0/dist/maplibre-gl.js"></script>
+<script src="../shared.js"></script>
+<script>
+const project = {{PROJECT_JSON}};
+setProjectTheme(project);
+
+// Tag link redirect → home filtered
+document.querySelectorAll('[data-project-tag]').forEach(el => el.addEventListener('click', e => {
+  e.preventDefault();
+  sessionStorage.setItem('activeTag', el.dataset.projectTag);
+  window.location.href = '../?tag=' + encodeURIComponent(el.dataset.projectTag);
+}));
+
+// Gallery carousel (only if multi-image)
+(function () {
+  const imgs = project.images || [];
+  if (imgs.length < 2) return;
+  let idx = 0;
+  const imgEl = document.getElementById('carousel-image');
+  const capEl = document.getElementById('carousel-caption');
+  const cntEl = document.getElementById('carousel-count');
+  const prev = document.getElementById('carousel-prev');
+  const next = document.getElementById('carousel-next');
+  function update() {
+    imgEl.src = imgs[idx];
+    if (capEl) capEl.textContent = (project.captions && project.captions[idx]) || '';
+    if (cntEl) cntEl.textContent = (idx + 1) + ' / ' + imgs.length;
+  }
+  if (prev) prev.addEventListener('click', e => { e.preventDefault(); idx = (idx - 1 + imgs.length) % imgs.length; update(); });
+  if (next) next.addEventListener('click', e => { e.preventDefault(); idx = (idx + 1) % imgs.length; update(); });
+})();
+
+document.addEventListener('DOMContentLoaded', () => {
+  requestAnimationFrame(() => initProjectGlobe(project));
+});
+</script>
+</body>
+</html>

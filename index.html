@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>egor bogautdinov</title>
+<link rel="icon" href="data:,">
+<link href="https://cdn.jsdelivr.net/npm/maplibre-gl@5.6.0/dist/maplibre-gl.css" rel="stylesheet">
+<link rel="stylesheet" href="shared.css">
+</head>
+<body>
+<header class="site-header" id="site-header">
+  <div class="site-header__inner">
+    <div class="site-name"><a href=".">egor bogautdinov</a></div>
+    <div></div>
+    <nav class="site-nav">
+      <a href=".">portfolio</a>
+      <a href="cv.html">cv</a>
+      <a href="#" class="contact-link" id="nav-contact">contact</a>
+    </nav>
+  </div>
+</header>
+
+<div class="drawer-backdrop" id="drawer-backdrop"></div>
+<aside class="drawer" id="contacts-drawer" aria-hidden="true">
+  <div class="drawer-top"><button type="button" id="close-drawer">close</button></div>
+  <div class="drawer-body">
+    <div class="drawer-links">
+      <div class="drawer-group">
+        <a href="mailto:egor.bogautdinov@gmail.com">egor.bogautdinov@gmail.com</a>
+      </div>
+      <div class="drawer-group">
+        <a href="https://www.linkedin.com/in/egor-bogautdinov/" target="_blank" rel="noopener noreferrer">linkedin</a>
+        <a href="https://t.me/echo_golf" target="_blank" rel="noopener noreferrer">telegram</a>
+        <a href="https://github.com/echo-golf-oscar-romeo" target="_blank" rel="noopener noreferrer">github</a>
+      </div>
+    </div>
+    <div class="drawer-globe-spacer"></div>
+    <div>
+      <div class="drawer-globe-wrap"><div id="contacts-globe" class="drawer-globe"></div></div>
+      <div class="drawer-globe-caption">based in hong kong</div>
+    </div>
+    <div style="flex-shrink:0; height:var(--pad);"></div>
+  </div>
+</aside>
+
+
+<div class="page">
+  <section class="view" id="view-home">
+    <div class="filter-row"><a href="#" class="filter-back" id="filter-back">back</a></div>
+    <div class="grid" id="project-grid"></div>
+    <div class="updated">last updated: 2026-05-20</div>
+  </section>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/maplibre-gl@5.6.0/dist/maplibre-gl.js"></script>
+<script src="shared.js"></script>
+<script>
+let activeTag = null;
+let projects = [];
+const grid = document.getElementById('project-grid');
+const filterBack = document.getElementById('filter-back');
+
+function filteredProjects() {
+  return activeTag ? projects.filter(p => p.tags.includes(activeTag)) : projects;
+}
+
+function cardHref(p) {
+  if (p.externalLink) return p.externalLink;
+  return p.id + '/';
+}
+
+function cardTarget(p) {
+  return p.externalLink ? '_blank' : '_self';
+}
+
+function renderHome() {
+  const items = filteredProjects();
+  filterBack.classList.toggle('is-visible', !!activeTag);
+  grid.innerHTML = items.map(p => {
+    const target = cardTarget(p);
+    const rel = p.externalLink ? 'rel="noopener noreferrer"' : '';
+    const media = (p.cover || (p.images && p.images.length))
+      ? `<a class="card-media" href="${cardHref(p)}" target="${target}" ${rel}><img src="${p.cover || p.images[0]}" alt="${p.name}"></a>`
+      : `<a class="card-media" href="${cardHref(p)}" target="${target}" ${rel}><div class="card-fallback" style="background:${p.color}; color:${p.textColor};">${p.name}</div></a>`;
+    return `<article class="card"><div class="card-title">${p.name}</div>${media}<div class="card-tags">${p.tags.map(t => `<a href="#" class="tag-link" data-tag="${t}">${t}</a>`).join('')}</div></article>`;
+  }).join('');
+  grid.querySelectorAll('[data-tag]').forEach(el => el.addEventListener('click', e => {
+    e.preventDefault();
+    activeTag = el.dataset.tag;
+    renderHome();
+  }));
+}
+
+filterBack.addEventListener('click', e => {
+  e.preventDefault();
+  activeTag = null;
+  renderHome();
+});
+
+fetch('projects.json')
+  .then(r => r.json())
+  .then(data => {
+    projects = data;
+    renderHome();
+  })
+  .catch(err => {
+    grid.innerHTML = '<div>failed to load projects. check projects.json.</div>';
+    console.error(err);
+  });
+</script>
+</body>
+</html>

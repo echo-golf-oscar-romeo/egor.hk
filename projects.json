@@ -1,0 +1,426 @@
+[
+  {
+    "id": "yellow-car",
+    "name": "yellow car, no returns",
+    "year": 2024,
+    "tags": ["photography", "personal", "2024"],
+    "location": "hong kong",
+    "coords": [114.1694, 22.3193],
+    "color": "#f1f85f",
+    "textColor": "#111111",
+    "fallback": false,
+    "summary": [
+      "short blurb about this project."
+    ],
+    "annotation": "longer description goes here. one paragraph, ~50–200 words. talk about context, methods, what you learned.",
+    "cover": "assets/images/yellow-car/cover.jpg",
+    "images": [
+      "../assets/images/yellow-car/01.jpg",
+      "../assets/images/yellow-car/02.jpg"
+    ],
+    "captions": [
+      "image 1.",
+      "image 2."
+    ],
+    "externalLink": null,
+    "liveLink": null
+  },
+  {
+    "id": "mudt5010-strava",
+    "name": "mudt5010: strava activities",
+    "year": 2024,
+    "tags": ["mapping", "mudt5010", "2024"],
+    "location": "hong kong",
+    "coords": [114.1694, 22.3193],
+    "color": "#df623c",
+    "textColor": "#ffffff",
+    "fallback": false,
+    "summary": [
+      "strava activity mapping for the mudt5010 course."
+    ],
+    "annotation": "describe the project here.",
+    "cover": "assets/images/mudt5010-strava/cover.jpg",
+    "images": [
+      "../assets/images/mudt5010-strava/01.jpg"
+    ],
+    "captions": [
+      "image 1."
+    ],
+    "externalLink": null,
+    "liveLink": null
+  },
+  {
+    "id": "urba6007-storymap",
+    "name": "urba6007: final storymap",
+    "year": 2025,
+    "tags": ["storymap", "urba6007", "2025"],
+    "location": "hong kong",
+    "coords": [114.1694, 22.3193],
+    "color": "#7844ea",
+    "textColor": "#ffffff",
+    "fallback": true,
+    "summary": [
+      "external storymap project."
+    ],
+    "annotation": "",
+    "cover": null,
+    "images": [],
+    "captions": [],
+    "externalLink": "https://example.com/storymap-url",
+    "liveLink": null
+  },
+  {
+    "id": "mudp2020-africa",
+    "name": "mudp2020: africa",
+    "year": 2024,
+    "tags": ["mudp2020", "africa", "2024"],
+    "location": "africa",
+    "coords": [21.0938, 7.1881],
+    "color": "#282ae1",
+    "textColor": "#ffffff",
+    "fallback": false,
+    "summary": [
+      "africa-focused mudp2020 work."
+    ],
+    "annotation": "describe the project here.",
+    "cover": "assets/images/mudp2020-africa/cover.jpg",
+    "images": [
+      "../assets/images/mudp2020-africa/01.jpg"
+    ],
+    "captions": [
+      "image 1."
+    ],
+    "externalLink": null,
+    "liveLink": null
+  },
+  {
+    "id": "mudp2020-bolzano",
+    "name": "mudp2020: bolzano html",
+    "year": 2024,
+    "tags": ["mudp2020", "bolzano", "web", "2024"],
+    "location": "bolzano",
+    "coords": [11.3548, 46.4983],
+    "color": "#ca3fb0",
+    "textColor": "#ffffff",
+    "fallback": false,
+    "summary": [
+      "html mapping page for bolzano in mudp2020."
+    ],
+    "annotation": "describe the project here.",
+    "cover": "assets/images/mudp2020-bolzano/cover.jpg",
+    "images": [
+      "../assets/images/mudp2020-bolzano/01.jpg"
+    ],
+    "captions": [
+      "image 1."
+    ],
+    "externalLink": null,
+    "liveLink": "https://example.com/bolzano-html"
+  },
+  {
+    "id": "studio-final",
+    "name": "studio: final project",
+    "year": 2025,
+    "tags": ["studio", "final", "2025"],
+    "location": "hong kong",
+    "coords": [114.1694, 22.3193],
+    "color": "#000000",
+    "textColor": "#ffffff",
+    "fallback": false,
+    "summary": [
+      "studio final project."
+    ],
+    "annotation": "describe the project here.",
+    "cover": "assets/images/studio-final/cover.jpg",
+    "images": [
+      "../assets/images/studio-final/01.jpg"
+    ],
+    "captions": [
+      "image 1."
+    ],
+    "externalLink": null,
+    "liveLink": "https://example.com/studio-final-live"
+  },
+  {
+    "id": "urba6004-embeddings",
+    "name": "urba6004: embeddings",
+    "year": 2025,
+    "tags": ["urba6004", "embeddings", "ml", "2025"],
+    "location": "hong kong",
+    "coords": [114.1694, 22.3193],
+    "color": "#f1f85f",
+    "textColor": "#111111",
+    "fallback": true,
+    "summary": [
+      "embedding experiments for urba6004."
+    ],
+    "annotation": "describe the project here.",
+    "cover": null,
+    "images": [
+      "../assets/images/urba6004-embeddings/01.jpg",
+      "../assets/images/urba6004-embeddings/02.jpg"
+    ],
+    "captions": [
+      "image 1.",
+      "image 2."
+    ],
+    "externalLink": null,
+    "liveLink": null
+  },
+  {
+    "id": "mudp2020-group",
+    "name": "mudp2020: group",
+    "year": 2024,
+    "tags": ["mudp2020", "group", "2024"],
+    "location": "hong kong",
+    "coords": [114.1694, 22.3193],
+    "color": "#7844ea",
+    "textColor": "#ffffff",
+    "fallback": true,
+    "summary": [
+      "group component of mudp2020."
+    ],
+    "annotation": "describe the project here.",
+    "cover": null,
+    "images": [
+      "../assets/images/mudp2020-group/01.jpg"
+    ],
+    "captions": [
+      "image 1."
+    ],
+    "externalLink": null,
+    "liveLink": null
+  },
+  {
+    "id": "project-sem-4",
+    "name": "project sem 4th year",
+    "year": 2023,
+    "tags": ["studio", "undergrad", "2023"],
+    "location": "moscow",
+    "coords": [37.6173, 55.7558],
+    "color": "#df623c",
+    "textColor": "#ffffff",
+    "fallback": false,
+    "summary": [
+      "fourth-year semester project."
+    ],
+    "annotation": "describe the project here.",
+    "cover": "assets/images/project-sem-4/cover.jpg",
+    "images": [
+      "../assets/images/project-sem-4/01.jpg"
+    ],
+    "captions": [
+      "image 1."
+    ],
+    "externalLink": null,
+    "liveLink": null
+  },
+  {
+    "id": "coursework-1",
+    "name": "coursework 1",
+    "year": 2022,
+    "tags": ["coursework", "undergrad", "2022"],
+    "location": "moscow",
+    "coords": [37.6173, 55.7558],
+    "color": "#282ae1",
+    "textColor": "#ffffff",
+    "fallback": true,
+    "summary": [
+      "first coursework paper."
+    ],
+    "annotation": "describe the project here.",
+    "cover": null,
+    "images": [],
+    "captions": [],
+    "externalLink": null,
+    "liveLink": null
+  },
+  {
+    "id": "coursework-2",
+    "name": "coursework 2",
+    "year": 2023,
+    "tags": ["coursework", "undergrad", "2023"],
+    "location": "moscow",
+    "coords": [37.6173, 55.7558],
+    "color": "#ca3fb0",
+    "textColor": "#ffffff",
+    "fallback": true,
+    "summary": [
+      "second coursework paper."
+    ],
+    "annotation": "describe the project here.",
+    "cover": null,
+    "images": [],
+    "captions": [],
+    "externalLink": null,
+    "liveLink": null
+  },
+  {
+    "id": "thesis",
+    "name": "thesis paper",
+    "year": 2023,
+    "tags": ["thesis", "undergrad", "2023"],
+    "location": "moscow",
+    "coords": [37.6173, 55.7558],
+    "color": "#000000",
+    "textColor": "#ffffff",
+    "fallback": false,
+    "summary": [
+      "undergraduate thesis."
+    ],
+    "annotation": "describe the project here.",
+    "cover": "assets/images/thesis/cover.jpg",
+    "images": [
+      "../assets/images/thesis/01.jpg"
+    ],
+    "captions": [
+      "image 1."
+    ],
+    "externalLink": null,
+    "liveLink": null
+  },
+  {
+    "id": "summer-school-urbanism",
+    "name": "summer school of urbanism",
+    "year": 2022,
+    "tags": ["education", "summer school", "2022"],
+    "location": "moscow",
+    "coords": [37.6173, 55.7558],
+    "color": "#f1f85f",
+    "textColor": "#111111",
+    "fallback": true,
+    "summary": [
+      "summer school programme."
+    ],
+    "annotation": "describe the experience here.",
+    "cover": null,
+    "images": [],
+    "captions": [],
+    "externalLink": null,
+    "liveLink": null
+  },
+  {
+    "id": "softculture",
+    "name": "softculture",
+    "year": 2022,
+    "tags": ["work", "2022"],
+    "location": "moscow",
+    "coords": [37.6173, 55.7558],
+    "color": "#7844ea",
+    "textColor": "#ffffff",
+    "fallback": true,
+    "summary": [
+      "work at softculture."
+    ],
+    "annotation": "describe the role and work here.",
+    "cover": null,
+    "images": [],
+    "captions": [],
+    "externalLink": null,
+    "liveLink": null
+  },
+  {
+    "id": "bestplace",
+    "name": "bestplace",
+    "year": 2022,
+    "tags": ["work", "2022"],
+    "location": "moscow",
+    "coords": [37.6173, 55.7558],
+    "color": "#df623c",
+    "textColor": "#ffffff",
+    "fallback": true,
+    "summary": [
+      "work at bestplace."
+    ],
+    "annotation": "describe the role and work here.",
+    "cover": null,
+    "images": [],
+    "captions": [],
+    "externalLink": null,
+    "liveLink": null
+  },
+  {
+    "id": "ozon",
+    "name": "ozon",
+    "year": 2022,
+    "tags": ["work", "2022"],
+    "location": "moscow",
+    "coords": [37.6173, 55.7558],
+    "color": "#282ae1",
+    "textColor": "#ffffff",
+    "fallback": true,
+    "summary": [
+      "work at ozon."
+    ],
+    "annotation": "describe the role and work here.",
+    "cover": null,
+    "images": [],
+    "captions": [],
+    "externalLink": null,
+    "liveLink": null
+  },
+  {
+    "id": "vkusvill",
+    "name": "vkusvill",
+    "year": 2022,
+    "tags": ["work", "2022"],
+    "location": "moscow",
+    "coords": [37.6173, 55.7558],
+    "color": "#ca3fb0",
+    "textColor": "#ffffff",
+    "fallback": true,
+    "summary": [
+      "work at vkusvill."
+    ],
+    "annotation": "describe the role and work here.",
+    "cover": null,
+    "images": [],
+    "captions": [],
+    "externalLink": null,
+    "liveLink": null
+  },
+  {
+    "id": "tinkoff",
+    "name": "tinkoff",
+    "year": 2022,
+    "tags": ["work", "2022"],
+    "location": "moscow",
+    "coords": [37.6173, 55.7558],
+    "color": "#000000",
+    "textColor": "#ffffff",
+    "fallback": true,
+    "summary": [
+      "work at tinkoff."
+    ],
+    "annotation": "describe the role and work here.",
+    "cover": null,
+    "images": [],
+    "captions": [],
+    "externalLink": null,
+    "liveLink": null
+  },
+  {
+    "id": "girl-on-ball-strava",
+    "name": "girl on a ball strava art",
+    "year": 2024,
+    "tags": ["strava", "art", "personal", "2024"],
+    "location": "hong kong",
+    "coords": [114.1694, 22.3193],
+    "color": "#f1f85f",
+    "textColor": "#111111",
+    "fallback": false,
+    "summary": [
+      "strava art piece."
+    ],
+    "annotation": "describe the route and the idea here.",
+    "cover": "assets/images/girl-on-ball-strava/cover.jpg",
+    "images": [
+      "../assets/images/girl-on-ball-strava/01.jpg"
+    ],
+    "captions": [
+      "image 1."
+    ],
+    "externalLink": null,
+    "liveLink": null
+  }
+]
